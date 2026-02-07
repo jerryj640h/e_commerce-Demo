@@ -1,0 +1,10 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /checkout
+Disallow: /profile
+Disallow: /my-orders
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml

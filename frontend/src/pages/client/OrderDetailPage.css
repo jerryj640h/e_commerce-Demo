@@ -1,0 +1,62 @@
+.order-detail-page {
+  padding: 40px 0;
+  min-height: 80vh;
+}
+
+.order-detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-info h2,
+.order-summary h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: var(--dark-color);
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.order-info p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.paid {
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.not-paid {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+.delivered {
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.not-delivered {
+  color: var(--warning-color);
+  font-weight: 600;
+}
+
+.summary-totals {
+  border-top: 2px solid var(--border-color);
+  padding-top: 15px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .order-detail-content {
+    grid-template-columns: 1fr;
+  }
+}

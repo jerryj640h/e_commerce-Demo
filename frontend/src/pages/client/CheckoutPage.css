@@ -1,0 +1,136 @@
+.checkout-page {
+  padding: 40px 0;
+  min-height: 80vh;
+}
+
+.checkout-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.checkout-form h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: var(--dark-color);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.payment-method {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: var(--light-color);
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.payment-method input[type="radio"] {
+  width: 20px;
+  height: 20px;
+}
+
+.payment-method label {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.payment-note {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.order-summary {
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.order-summary h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: var(--dark-color);
+}
+
+.order-items {
+  margin-bottom: 20px;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.item-name {
+  font-weight: 500;
+  color: var(--dark-color);
+  margin-bottom: 5px;
+}
+
+.item-qty {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.item-price {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.summary-totals {
+  border-top: 2px solid var(--border-color);
+  padding-top: 15px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary-row.total {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 2px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+  }
+}

@@ -1,0 +1,48 @@
+.newsletter-signup {
+  max-width: 500px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 30px;
+}
+
+.newsletter-signup h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: var(--dark-color);
+}
+
+.newsletter-signup p {
+  margin-bottom: 25px;
+  color: #6b7280;
+}
+
+.newsletter-note {
+  display: block;
+  margin-top: 10px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.newsletter-inline {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+}
+
+.newsletter-inline .newsletter-input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.newsletter-inline .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .newsletter-inline {
+    flex-direction: column;
+  }
+}
