@@ -7,7 +7,6 @@ import 'react-toastify/dist/ReactToastify.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import PrivateRoute from './components/PrivateRoute';
-import AdminRoute from './components/AdminRoute';
 import GoogleAnalytics from './components/GoogleAnalytics';
 import { useSiteSettings } from './hooks/useSiteSettings';
 
@@ -24,15 +23,7 @@ import LoginPage from './pages/client/LoginPage';
 import RegisterPage from './pages/client/RegisterPage';
 import ProfilePage from './pages/client/ProfilePage';
 
-// Pages - Admin
-import AdminDashboard from './pages/admin/AdminDashboard';
-import AdminProducts from './pages/admin/AdminProducts';
-import AdminProductForm from './pages/admin/AdminProductForm';
-import AdminCategories from './pages/admin/AdminCategories';
-import AdminOrders from './pages/admin/AdminOrders';
-import AdminUsers from './pages/admin/AdminUsers';
-import AdminSEO from './pages/admin/AdminSEO';
-import AdminAnalytics from './pages/admin/AdminAnalytics';
+// Admin pages removed - now in separate admin app
 
 function App() {
   const { seo } = useSiteSettings();
@@ -60,16 +51,7 @@ function App() {
           <Route path="/order/:id" element={<PrivateRoute><OrderDetailPage /></PrivateRoute>} />
           <Route path="/profile" element={<PrivateRoute><ProfilePage /></PrivateRoute>} />
           
-          {/* Admin Routes */}
-          <Route path="/admin" element={<AdminRoute><AdminDashboard /></AdminRoute>} />
-          <Route path="/admin/products" element={<AdminRoute><AdminProducts /></AdminRoute>} />
-          <Route path="/admin/products/new" element={<AdminRoute><AdminProductForm /></AdminRoute>} />
-          <Route path="/admin/products/edit/:id" element={<AdminRoute><AdminProductForm /></AdminRoute>} />
-          <Route path="/admin/categories" element={<AdminRoute><AdminCategories /></AdminRoute>} />
-          <Route path="/admin/orders" element={<AdminRoute><AdminOrders /></AdminRoute>} />
-          <Route path="/admin/users" element={<AdminRoute><AdminUsers /></AdminRoute>} />
-          <Route path="/admin/seo" element={<AdminRoute><AdminSEO /></AdminRoute>} />
-          <Route path="/admin/analytics" element={<AdminRoute><AdminAnalytics /></AdminRoute>} />
+          {/* Admin routes removed - admin panel is now a separate application on port 3001 */}
         </Routes>
       </main>
       <Footer />

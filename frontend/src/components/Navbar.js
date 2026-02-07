@@ -37,7 +37,7 @@ const Navbar = () => {
                 🛒 Cart {getCartCount() > 0 && <span className="cart-badge">{getCartCount()}</span>}
               </Link>
               {user.isAdmin && (
-                <Link to="/admin" className="nav-link admin-link">Admin</Link>
+                <a href="http://localhost:3001" target="_blank" rel="noopener noreferrer" className="nav-link admin-link">Admin Panel</a>
               )}
               <div className="user-menu">
                 <span className="user-name">{user.name}</span>
